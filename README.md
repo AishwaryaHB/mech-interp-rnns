@@ -6,7 +6,7 @@
 
   <a href="https://drive.google.com/file/d/10v1HZv70PXbKJmz1eDuecSIlr5n-hEPX/view?usp=sharing" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">COSYNE '26 Poster</a>
 
-  <a href="https://openreview.net/forum?id=N8wI0EZ5ZP" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">MechInterp Workshop Full Paper: ICML 2026</a>
+  <a href="https://openreview.net/forum?id=N8wI0EZ5ZP" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">ICML 2026 MechInterp Workshop Full Paper</a>
 
   <a href="https://aishwaryahb.github.io/mech-interp-rnns/" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">BioRxiv Preprint</a>
 
