@@ -1,10 +1,15 @@
-<p align="center" style="margin-bottom: 0.5em;">
-  <a href="https://github.com/AishwaryaHB/mech-interp-rnns/" target="_target" style="display:inline-block; padding:8px 16px; margin:4px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px; font-size:14px; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">GitHub</a>
-  <a href="https://openreview.net/forum?id=KxEselcinr" target="_target" style="display:inline-block; padding:8px 16px; margin:4px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px; font-size:14px; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">NeurReps '25 Paper</a>
-  <a href="https://drive.google.com/file/d/10v1HZv70PXbKJmz1eDuecSIlr5n-hEPX/view?usp=sharing" target="_target" style="display:inline-block; padding:8px 16px; margin:4px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px; font-size:14px; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">COSYNE '26 Poster</a>
-  <a href="https://openreview.net/forum?id=N8wI0EZ5ZP" target="_target" style="display:inline-block; padding:8px 16px; margin:4px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px; font-size:14px; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">MechInterp Workshop Full Paper: ICML 2026</a>
-</p>
-  <a href="https://aishwaryahb.github.io/mech-interp-rnns/" target="_target" style="display:inline-block; padding:8px 16px; margin:4px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px; font-size:14px; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">BioRxiv Preprint</a>
+<p style="display:flex; flex-wrap:nowrap; justify-content:safe center; align-items:center; gap:6px; margin-bottom:0.5em; overflow-x:auto; font-size:13px; font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif;">
+
+  <a href="https://github.com/AishwaryaHB/mech-interp-rnns/" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">GitHub</a>
+
+  <a href="https://openreview.net/forum?id=KxEselcinr" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">NeurReps '25 Paper</a>
+
+  <a href="https://drive.google.com/file/d/10v1HZv70PXbKJmz1eDuecSIlr5n-hEPX/view?usp=sharing" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">COSYNE '26 Poster</a>
+
+  <a href="https://openreview.net/forum?id=N8wI0EZ5ZP" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">MechInterp Workshop Full Paper: ICML 2026</a>
+
+  <a href="https://aishwaryahb.github.io/mech-interp-rnns/" target="_blank" style="flex-shrink:0; white-space:nowrap; padding:8px 12px; background-color:#0969da; color:white; text-decoration:none; border-radius:6px;">BioRxiv Preprint</a>
+
 </p>
 
 # From Black Boxes to Circuit Diagrams
